@@ -7,7 +7,7 @@ https://github.com/user-attachments/assets/26310af7-bd3f-4006-a075-11477b5112f9
 ## 🧭 About Me
 
 * 💻 **Software Engineer | Full-Stack Developer**
-* 🚀 Building production-oriented applications with **React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase, and Docker**.
+* 🚀 Building production-oriented applications with **React, Next.js, TypeScript, Node.js, Java, PostgreSQL, Supabase, and Docker**.
 * 🔐 Expanding my knowledge in **Cybersecurity and IT Governance**.
 
 ## 📫 Connect with Me
