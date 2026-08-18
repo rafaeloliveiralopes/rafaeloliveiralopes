@@ -6,10 +6,9 @@ https://github.com/user-attachments/assets/26310af7-bd3f-4006-a075-11477b5112f9
 
 ## 🧭 About Me
 
-- 🎯 **Full-Stack developer** focused on web applications.  
-- 📚 Currently studying **Software Engineering** at *Centro Universitário Anhanguera Pitágoras*.  
-- 🤝 Currently working as a **volunteer developer** for the *Associação Quilombola João Borges Vieira*.  
-- 🎶 Passionate about **music**, **reading**, and **technology**.
+* 💻 **Software Engineer | Full-Stack Developer**
+* 🚀 Building production-oriented applications with **React, Next.js, TypeScript, Node.js, PostgreSQL, Supabase, and Docker**.
+* 🔐 Expanding my knowledge in **Cybersecurity and IT Governance**.
 
 ## 📫 Connect with Me
 
