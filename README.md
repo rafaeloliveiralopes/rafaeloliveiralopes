@@ -74,6 +74,8 @@ https://github.com/user-attachments/assets/26310af7-bd3f-4006-a075-11477b5112f9
 
 | Project                        | Description                                      | Stack                | Link                                                                            |
 | ------------------------------ | ------------------------------------------------ | -------------------- | ------------------------------------------------------------------------------- |
+|**Phishing Simulation Lab** | Controlled phishing simulation and mitigation analysis | Kali Linux · SET · Python | [🔗 Repository](https://github.com/rafaeloliveiralopes/cibersecurity-desafio-phishing) |
+|**Ransomware Lab** | File encryption, recovery and data availability analysis | Kali Linux · Python · pyaes | [🔗 Repository](https://github.com/rafaeloliveiralopes/ransomware-lab) |
 |**Studio Karebeleza**       | Landing Page for a beauty salon                  | React · TailwindCSS  | [🔗 Repository](https://github.com/rafaeloliveiralopes/studio-karebeleza)       |
 |**LabenuSystem**            | Backend project developed in the Labenu bootcamp | TypeScript · Node.js | [🔗 Repository](https://github.com/rafaeloliveiralopes/LabenuSystem)            |
 |**Case Promobit**           | Front-end technical challenge                    | React · REST API     | [🔗 Repository](https://github.com/rafaeloliveiralopes/case-promobit)           |
